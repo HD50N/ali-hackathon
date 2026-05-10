@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+browser-use
+langchain-openai
+python-dotenv
+pydantic
